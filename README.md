@@ -61,7 +61,8 @@ NPROC_PER_NODE=1 xtuner train 配置文件 --deepspeed deepspeed_zero1
 python3 /root/Project/InternLM/code/XTuner/xtuner/configs/internvl/v1_5/convert_to_official.py ./internvl_v2_internlm2_2b_lora_finetune_copy.py /root/Project/ReceipeLLM/work_dirs/internvl_v2_internlm2_2b_lora_finetune_copy/iter_14210.pth /root/Project/ReceipeLLM/InternVL2-2B-Receipe/
 ```
 
-（6）预训练权重：
+（6）预训练权重：通过网盘分享的文件：iter_14210.pth
+链接: https://pan.baidu.com/s/15vi9ESb8mjON3i3DDzEraA 提取码: 246f
 
 ### 3. 可视化
 
